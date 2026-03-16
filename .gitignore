@@ -47,3 +47,5 @@ rag/chroma_store/
 
 # Logs
 *.log
+
+data/processed_data.csv
