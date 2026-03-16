@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.env
+.venv
+
+# VS Code
+.vscode/
+tempCodeRunnerFile.py
+
+# Data files — raw CSVs are large, don't push to GitHub
+data/raw/*.csv
+data/processed/*.csv
+
+# Keep the folder structure but not the data
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/eda_plots/.gitkeep
+
+# Models — pkl files can be large
+models/*.pkl
+
+# Keep models folder
+!models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Chroma vector store (large)
+rag/chroma_store/
+
+# Logs
+*.log
