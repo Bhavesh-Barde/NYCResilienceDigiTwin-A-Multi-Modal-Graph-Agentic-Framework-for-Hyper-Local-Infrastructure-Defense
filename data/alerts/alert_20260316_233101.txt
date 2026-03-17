@@ -1,0 +1,49 @@
+
+=================================================================
+  NYC RESILIENCETWIN — FLOOD RISK ALERT
+  Generated: 2026-03-16 23:31:01
+=================================================================
+
+TRIGGER EVENT
+  Street   : 1 COURT
+  Borough  : BROOKLYN
+  Lat/Lon  : 40.60464458653268, -73.9619738608226
+  Risk Score: 1.000
+  Threshold : 0.6
+
+ALERT SUMMARY
+  Primary alerts   : 1 location(s)
+  Secondary alerts : 1 connected location(s)
+  Total at risk    : 2 location(s)
+
+=================================================================
+PRIMARY ALERT LOCATIONS
+=================================================================
+  >>> 1 COURT — BROOKLYN
+    Risk Score   : 1.000
+    Reason       : Direct flood risk score 1.000 ≥ threshold 0.6
+    Dist to CSO  : 3003m
+    GI Assets    : 1 within 500m
+    Flood History: 1 flood events recorded
+
+=================================================================
+SECONDARY ALERT LOCATIONS (connected via drainage graph)
+=================================================================
+  !!! EAST   14 STREET — BROOKLYN
+    Risk Score : 0.420
+    Connection : downhill drainage path | 419m from primary alert
+    Hop        : 1 edge(s) from primary
+
+=================================================================
+RECOMMENDED IMMEDIATE ACTIONS
+=================================================================
+  1. Notify NYC DEP Operations Center
+  2. Deploy inspection teams to PRIMARY alert locations
+  3. Pre-position sandbags at identified drainage sinks
+  4. Issue advisory to residents in affected ZIP codes
+  5. Monitor NOAA precipitation forecast for next 24h
+  6. If precipitation forecast > 10mm: escalate to Emergency Level 2
+
+  Reference: NYC Emergency Management Flood Response Protocol
+  Based on: Farahmand et al. (2021) ST-GNN framework
+=================================================================

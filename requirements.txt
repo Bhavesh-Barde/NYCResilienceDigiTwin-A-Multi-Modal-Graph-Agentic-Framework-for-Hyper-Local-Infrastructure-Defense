@@ -20,7 +20,7 @@ sentence-transformers
 chromadb
 # NYC ResilienceTwin
 # pip install -r requirements.txt
-
+xgboost
 scipy>=1.11
 requests>=2.31
 urllib3>=2.0
@@ -30,4 +30,4 @@ tqdm>=4.66
 langchain-community>=0.2
 chromadb>=0.5
 pypdf>=4.0
-
+contextily

@@ -48,7 +48,10 @@ features = [
     "precip_mm", "precip_3d", "precip_7d",
     "tmax_c", "tmin_c", "wind_ms",
     # infrastructure
-    "blockage_rate", "total_basins", "street_complaint_freq",
+    "street_complaint_freq",
+    # drainage infrastructure
+    "gi_count_500m", "gi_operational_pct",
+    "dist_to_cso_m", "cso_overflow_freq",
     # complaint metadata
     "is_dep", "is_open",
     "channel_phone", "channel_online", "channel_mobile",
